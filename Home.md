@@ -10,8 +10,8 @@
 
 [Component Hierarchy](component_hierarchy.md)
 
-[Sample State](https://www.google.com)
+[Sample State](sample-state.md)
 
-[Routes](https://www.google.com)
+[Routes](routes.md)
 
-[Schema](https://www.google.com)
+[Schema](schema.md)
