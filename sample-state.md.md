@@ -3,14 +3,6 @@
 ```
 {
   entities: {
-    users: {
-      11: {
-        id: 11,
-        username: "ckane",
-        fname: "Cory",
-        lname: "Kane"
-      }
-    },
     projects {
       2: {
         id: 2,
