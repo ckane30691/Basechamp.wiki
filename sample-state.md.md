@@ -47,21 +47,21 @@
         author_id: 11,
         project_id: 2
       }
-    },
-    ui: {
+    }
+  }
+  ui: {
     loading: true/false
-    },
-    errors: {
-      login: ["Incorrect username/password combination"],
-      Form: ["Form cannot be blank"],
-    },
-    session: {
-      currentUser: {
-        id: 11,
-        username: "ckane",
-        fname: "Cory",
-        lname: "Kane"
-      }
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    Form: ["Form cannot be blank"],
+  },
+  session: {
+    currentUser: {
+      id: 11,
+      username: "ckane",
+      fname: "Cory",
+      lname: "Kane"
     }
   }
 }
