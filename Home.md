@@ -4,7 +4,7 @@
 
 ## Proposal
 
-[Heroku Link](https://basechamp.herokuapp.com/#/)
+[Live Site](https://basechamp.herokuapp.com/#/)
 
 [MVP List](mvp-list.md)
 
